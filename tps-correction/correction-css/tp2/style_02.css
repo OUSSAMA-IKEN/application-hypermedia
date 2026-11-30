@@ -1,0 +1,33 @@
+.titre {
+  width: 300px;
+  /* border: 1px;
+  border-style: solid;
+  border-color: blue; */
+
+  /* shorthand */
+  border: 2px solid #7b001d;
+
+  /* borders */
+  border-radius: 15px;
+
+  /* ombre */
+  box-shadow: 10px 10px 20px 2px #7b001d;
+
+  /* margins */
+  /* margin-top: 20rem;
+  margin-right: 20rem;
+  margin-left: 30rem;
+  margin-bottom: 21rem; */
+
+  /* shorthand */
+  margin: 20rem 20rem 0rem;
+
+  /* Paddings */
+  /* padding-top: 2rem;
+  padding-right: 4rem;
+  padding-left: 1rem;
+  padding-bottom: 2rem; */
+
+  /* shorthand */
+  padding: 2rem 4rem 1rem 1rem;
+}

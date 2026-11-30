@@ -1,0 +1,13 @@
+h1 {
+  background: #dcee13;
+  width: 20rem;
+  height: 200px;
+  display: none;
+}
+
+span {
+  display: inline-block;
+  background: #ffb33a;
+  width: 200px;
+  height: 300px;
+}

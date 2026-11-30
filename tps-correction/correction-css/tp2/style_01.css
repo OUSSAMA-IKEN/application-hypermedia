@@ -1,0 +1,10 @@
+.titre {
+  background: #09f905;
+  /* width: 400px; */
+  height: 700px;
+  /* height: 100px; */
+  min-width: 300px;
+  /* max-height: 500px; */
+  /* min-height: 300px; */
+  max-height: 300px;
+}
