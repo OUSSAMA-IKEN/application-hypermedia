@@ -1,0 +1,24 @@
+* {
+  font-family: Arial;
+}
+
+h1 {
+  color: #194350;
+  font-size: 32px;
+}
+
+/* #mg{
+    color:green;
+} */
+
+.sous-titre {
+  color: #194350;
+}
+
+body {
+  background-color: #fffce1;
+}
+
+section {
+  background-color: #cfebff;
+}
