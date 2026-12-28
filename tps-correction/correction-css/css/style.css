@@ -2,11 +2,6 @@
   font-family: Arial;
 }
 
-h1 {
-  color: #194350;
-  font-size: 32px;
-}
-
 /* #mg{
     color:green;
 } */
@@ -16,9 +11,36 @@ h1 {
 }
 
 body {
-  background-color: #fffce1;
+  background-image: linear-gradient(40deg, rgb(96, 160, 248), rgb(50, 2, 80));
 }
 
 section {
   background-color: #cfebff;
+}
+
+h1 {
+  font-size: 32px;
+  color: #194350;
+  text-align: center;
+}
+
+h3 {
+  font-size: 24px;
+}
+
+.nos-formations div p {
+  font-style: italic;
+  text-justify: auto;
+  line-height: 1.8rem;
+}
+
+.dev{
+  background-color: rgba(82, 189, 255, 70%);
+}
+
+
+.nos-formations{
+  background-image: url(./image.jpg);
+  background-size:cover;
+  
 }
